@@ -4,7 +4,6 @@ import com.flm.sistema_gestion_flm.dto.response.JwtResponse;
 import com.flm.sistema_gestion_flm.dto.request.LoginRequest;
 import com.flm.sistema_gestion_flm.dto.response.MessageResponse;
 import com.flm.sistema_gestion_flm.dto.request.SignupRequest;
-import com.flm.sistema_gestion_flm.service.AuthService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.media.Content;
 import io.swagger.v3.oas.annotations.media.Schema;
